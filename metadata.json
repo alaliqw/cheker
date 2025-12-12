@@ -1,0 +1,5 @@
+{
+  "name": "Baggins Expiry Tracker",
+  "description": "Inventory and expiration date management for Baggins Coffee (Basseynaya 20).",
+  "requestFramePermissions": []
+}
